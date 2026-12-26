@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>posimap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="map" tabindex="0" aria-label="Map. Drag to move, scroll to zoom, click to label."></canvas>
+  <div id="scale"><i></i><span></span></div>
+  <div id="read" aria-live="off"></div>
+  <div id="busy" hidden></div>
+</main>
+<aside>
+  <header><h1 id="name">posimap</h1><div id="scenes" role="group" aria-label="Area" hidden></div><select id="many" aria-label="Area" hidden></select><p id="where"></p></header>
+
+  <section>
+    <h2>Map</h2>
+    <div class="tabs" role="group" aria-label="Layer">
+      <button data-view="classes" class="on">Classes</button><button data-view="confidence">Confidence</button><button data-view="photo">Photo</button>
+    </div>
+    <h2 class="second">Inside the engine</h2>
+    <div class="tabs" role="group" aria-label="Engine">
+      <button data-view="trees">Trees</button><button data-view="network">Network</button><button data-view="disagreement">Disagree</button>
+    </div>
+    <p id="explain" class="hint"></p>
+    <label class="row">Strength <input id="alpha" type="range" min="0" max="100" value="55"></label>
+  </section>
+
+  <section>
+    <h2>Correct the map</h2>
+    <p class="hint">Pick what you see, then click the place. Keys 1 to 5 change the class.</p>
+    <div id="classes" role="radiogroup" aria-label="Class of the next label"></div>
+    <label class="row">Spot radius <input id="radius" type="range" min="4" max="24" value="8"><output id="radiusOut"></output></label>
+    <div class="buttons">
+      <button id="suggest">Where should I look?</button>
+      <button id="undo" disabled>Undo</button>
+      <button id="clear" disabled>Clear</button>
+    </div>
+    <p id="count" class="hint"></p>
+  </section>
+
+  <section>
+    <h2>Area</h2>
+    <select id="zone" aria-label="Zone"></select>
+    <div id="bar"></div>
+    <dl id="areas"></dl>
+  </section>
+
+  <section>
+    <button id="export" class="main">Save the map</button>
+    <p id="saved" class="hint"></p>
+  </section>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>

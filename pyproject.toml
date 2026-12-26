@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posimap"
+version = "0.1.0"
+description = "Seagrass Segmentation Engine: calibrated segmentation of seagrass canopy in drone imagery, with few-label adaptation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ermis Tatsis" }]
+keywords = ["seagrass", "Posidonia oceanica", "drone", "Sentinel-2", "segmentation", "remote sensing", "LightGBM", "active learning"]
+classifiers = ["Topic :: Scientific/Engineering :: GIS", "Topic :: Scientific/Engineering :: Image Recognition", "Programming Language :: Python :: 3"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "opencv-python-headless>=4.8", "lightgbm>=4.1", "rasterio>=1.3", "pyproj>=3.6", "shapely>=2.0"]
+
+[project.urls]
+Source = "https://github.com/ermistats/seagrass-segmentation-engine"
+
+[project.optional-dependencies]
+net = ["torch>=2.2", "torchvision>=0.17"]
+plots = ["matplotlib>=3.8"]
+dev = ["pillow>=10", "pytest>=8", "ruff>=0.6", "matplotlib>=3.8", "pyshp>=2.3"]
+
+[project.scripts]
+posimap = "posimap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+posimap = ["weights/*", "app/static/*", "satellite/weights/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not network'"
+markers = ["network: needs internet access"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests", "scripts"]
+extend-exclude = ["runs", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["E741", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/update_docs.py" = ["E501"]  # sentences

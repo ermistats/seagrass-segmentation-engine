@@ -1,0 +1,200 @@
+{
+ "west1": {
+  "without": {
+   "n": 40895,
+   "agreement": 0.8834087296735542,
+   "balanced": 0.6769325706493575,
+   "canopy_precision": 0.8864856074158399,
+   "canopy_recall": 0.9098647971957937,
+   "canopy_f1": 0.8980230642504119
+  },
+  "map": {
+   "n": 40895,
+   "agreement": 0.8832864653380609,
+   "balanced": 0.6768155568417282,
+   "canopy_precision": 0.8864856074158399,
+   "canopy_recall": 0.9098647971957937,
+   "canopy_f1": 0.8980230642504119
+  },
+  "same class as the published map": 0.8670557684124248,
+  "areas 10-150 m": {
+   "canopy_ha": 5.4834375,
+   "sand_ha": 3.00214375,
+   "rock_ha": 0.2989125,
+   "hidden_ha": 6.9159500000000005,
+   "thin_ha": 0.031331250000000005,
+   "canopy_lower_ha": 5.4834375,
+   "canopy_upper_ha": 12.430718749999999,
+   "canopy_share_of_visible": 0.6219993591070604,
+   "visible_share": 0.560383364242115
+  }
+ },
+ "west2": {
+  "without": {
+   "n": 43119,
+   "agreement": 0.7735800923026972,
+   "balanced": 0.6558656774612723,
+   "canopy_precision": 0.6638601628992404,
+   "canopy_recall": 0.9726468222043443,
+   "canopy_f1": 0.7891215664944248
+  },
+  "map": {
+   "n": 43119,
+   "agreement": 0.8033117651151465,
+   "balanced": 0.6579660753875551,
+   "canopy_precision": 0.7136251844564683,
+   "canopy_recall": 0.9726468222043443,
+   "canopy_f1": 0.8232423537422686
+  },
+  "same class as the published map": 0.8279296760041576,
+  "areas 10-150 m": {
+   "canopy_ha": 4.54489375,
+   "sand_ha": 2.94315,
+   "rock_ha": 0.47721875,
+   "hidden_ha": 10.491518750000001,
+   "thin_ha": 0.44356875,
+   "canopy_lower_ha": 4.54489375,
+   "canopy_upper_ha": 15.479981250000002,
+   "canopy_share_of_visible": 0.5404905408227808,
+   "visible_share": 0.44490346739610637
+  }
+ },
+ "west3": {
+  "without": {
+   "n": 40197,
+   "agreement": 0.7311490907281638,
+   "balanced": 0.6743137712217577,
+   "canopy_precision": 0.7893636300271833,
+   "canopy_recall": 0.9280504793903138,
+   "canopy_f1": 0.8531073446327684
+  },
+  "map": {
+   "n": 40197,
+   "agreement": 0.7311490907281638,
+   "balanced": 0.6743137712217577,
+   "canopy_precision": 0.7893636300271833,
+   "canopy_recall": 0.9280504793903138,
+   "canopy_f1": 0.8531073446327684
+  },
+  "same class as the published map": 0.8123084500875657,
+  "areas 10-150 m": {
+   "canopy_ha": 4.7413125,
+   "sand_ha": 4.9432687500000005,
+   "rock_ha": 0.5826250000000001,
+   "hidden_ha": 2.078325,
+   "thin_ha": 0.07641875000000001,
+   "canopy_lower_ha": 4.7413125,
+   "canopy_upper_ha": 6.896056250000001,
+   "canopy_share_of_visible": 0.45838016169379686,
+   "visible_share": 0.832689312064531
+  }
+ },
+ "east1": {
+  "without": {
+   "n": 39988,
+   "agreement": 0.858407522256677,
+   "balanced": 0.688932346995754,
+   "canopy_precision": 0.8090970807875085,
+   "canopy_recall": 0.9473767885532591,
+   "canopy_f1": 0.8727938484071769
+  },
+  "map": {
+   "n": 39988,
+   "agreement": 0.858407522256677,
+   "balanced": 0.688932346995754,
+   "canopy_precision": 0.8090970807875085,
+   "canopy_recall": 0.9473767885532591,
+   "canopy_f1": 0.8727938484071769
+  },
+  "same class as the published map": 0.8665299936171565,
+  "areas 10-150 m": {
+   "canopy_ha": 3.95544375,
+   "sand_ha": 3.66808125,
+   "rock_ha": 0.16891875,
+   "hidden_ha": 8.24374375,
+   "thin_ha": 0.0807875,
+   "canopy_lower_ha": 3.95544375,
+   "canopy_upper_ha": 12.279975,
+   "canopy_share_of_visible": 0.502391410134181,
+   "visible_share": 0.48850551980132745
+  }
+ },
+ "east2": {
+  "without": {
+   "n": 36188,
+   "agreement": 0.9169061567370399,
+   "balanced": 0.728704014916308,
+   "canopy_precision": 0.9164590470258487,
+   "canopy_recall": 0.9761983745231382,
+   "canopy_f1": 0.9453859127780901
+  },
+  "map": {
+   "n": 36188,
+   "agreement": 0.9185365314468885,
+   "balanced": 0.7297016476521889,
+   "canopy_precision": 0.9164590470258487,
+   "canopy_recall": 0.9761983745231382,
+   "canopy_f1": 0.9453859127780901
+  },
+  "same class as the published map": 0.8857568426656646,
+  "areas 10-150 m": {
+   "canopy_ha": 4.181337500000001,
+   "sand_ha": 3.4408375,
+   "rock_ha": 0.14349375,
+   "hidden_ha": 8.1459875,
+   "thin_ha": 0.03151875,
+   "canopy_lower_ha": 4.181337500000001,
+   "canopy_upper_ha": 12.358843750000002,
+   "canopy_share_of_visible": 0.5362622740571521,
+   "visible_share": 0.4890611499905132
+  }
+ },
+ "east3": {
+  "without": {
+   "n": 43231,
+   "agreement": 0.859383312900465,
+   "balanced": 0.7314951824708736,
+   "canopy_precision": 0.9636154988524369,
+   "canopy_recall": 0.7911217025049878,
+   "canopy_f1": 0.8688903767727798
+  },
+  "map": {
+   "n": 43231,
+   "agreement": 0.859383312900465,
+   "balanced": 0.7314951824708736,
+   "canopy_precision": 0.9636154988524369,
+   "canopy_recall": 0.7911217025049878,
+   "canopy_f1": 0.8688903767727798
+  },
+  "same class as the published map": 0.8666145776661418,
+  "areas 10-150 m": {
+   "canopy_ha": 3.6537062500000004,
+   "sand_ha": 6.553156250000001,
+   "rock_ha": 0.254375,
+   "hidden_ha": 8.3188375,
+   "thin_ha": 0.18186875,
+   "canopy_lower_ha": 3.6537062500000004,
+   "canopy_upper_ha": 12.154412500000001,
+   "canopy_share_of_visible": 0.3432932232542544,
+   "visible_share": 0.5612877239971772
+  }
+ },
+ "all": {
+  "without": {
+   "n": 243618,
+   "agreement": 0.8354555082136788,
+   "balanced": 0.6719217043584059,
+   "canopy_precision": 0.8434842421210605,
+   "canopy_recall": 0.9074335687857383,
+   "canopy_f1": 0.8742910846809476
+  },
+  "map": {
+   "n": 243618,
+   "agreement": 0.8409395036491556,
+   "balanced": 0.6747811226132389,
+   "canopy_precision": 0.8515997878734312,
+   "canopy_recall": 0.9074335687857383,
+   "canopy_f1": 0.8786305634986289
+  }
+ }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "Seagrass Segmentation Engine (posimap)"
+repository-code: "https://github.com/ermistats/seagrass-segmentation-engine"
+authors:
+  - family-names: Tatsis
+    given-names: Ermis
+version: 0.1.0
+date-released: "2026-12-26"
+license: MIT
+keywords: [seagrass, Posidonia oceanica, drone, Sentinel-2, semantic segmentation, active learning]

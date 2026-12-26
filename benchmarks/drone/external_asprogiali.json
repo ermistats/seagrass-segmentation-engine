@@ -1,0 +1,341 @@
+{
+ "model": {
+  "trees.txt": "d4ac14e3a7083d677f794fbd6113da51a2c32b553fd60bfc5422252a663df945",
+  "net.pt": "8ca3bf24e0e06b84737281ecb14077d4bd81b2e0beb306423e48e371b80a248e"
+ },
+ "points": 52,
+ "deep_limit_left_out": 10,
+ "metrics": {
+  "balanced": {
+   "value": 0.9761904761904762,
+   "interval": [
+    0.9210526315789473,
+    1.0
+   ]
+  },
+  "precision": {
+   "value": 0.9411764705882353,
+   "interval": [
+    0.8,
+    1.0
+   ]
+  },
+  "recall": {
+   "value": 1.0,
+   "interval": [
+    1.0,
+    1.0
+   ]
+  },
+  "f1": {
+   "value": 0.9696969696969697,
+   "interval": [
+    0.8888888888888888,
+    1.0
+   ]
+  },
+  "accuracy": {
+   "value": 0.972972972972973,
+   "interval": [
+    0.918918918918919,
+    1.0
+   ]
+  },
+  "auc_all_points": 0.9255952380952381,
+  "counts": {
+   "Posidonia oceanica": {
+    "canopy": 16,
+    "other": 0,
+    "not decided": 12
+   },
+   "Matte morte": {
+    "canopy": 0,
+    "other": 3,
+    "not decided": 0
+   },
+   "Sand": {
+    "canopy": 0,
+    "other": 6,
+    "not decided": 3
+   },
+   "Rock": {
+    "canopy": 1,
+    "other": 11,
+    "not decided": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.2275010198354721
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.7366148233413696
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.5569112300872803
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.4366297721862793
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.10129810869693756
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.17806799709796906
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.1173374205827713
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.01007530465722084
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.35446301102638245
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.5288757681846619
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.1220482736825943
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.42015349864959717
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.7889267206192017
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.9579891562461853
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.8711755871772766
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.9018974304199219
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.12678489089012146
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.8107431530952454
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.9534244537353516
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.9662427306175232
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.9095933437347412
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.04301735386252403
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.9785109162330627
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.876535177230835
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.42993655800819397
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.7514827251434326
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "not decided",
+   "canopy_probability": 0.0251615010201931
+  },
+  {
+   "habitat": "Posidonia oceanica",
+   "call": "canopy",
+   "canopy_probability": 0.731124758720398
+  },
+  {
+   "habitat": "Matte morte",
+   "call": "other",
+   "canopy_probability": 0.002520062029361725
+  },
+  {
+   "habitat": "Matte morte",
+   "call": "other",
+   "canopy_probability": 0.03708050400018692
+  },
+  {
+   "habitat": "Matte morte",
+   "call": "other",
+   "canopy_probability": 0.03464856371283531
+  },
+  {
+   "habitat": "Sand",
+   "call": "other",
+   "canopy_probability": 0.02679603174328804
+  },
+  {
+   "habitat": "Sand",
+   "call": "other",
+   "canopy_probability": 0.014902777969837189
+  },
+  {
+   "habitat": "Sand",
+   "call": "other",
+   "canopy_probability": 0.00018376098887529224
+  },
+  {
+   "habitat": "Sand",
+   "call": "not decided",
+   "canopy_probability": 0.09886566549539566
+  },
+  {
+   "habitat": "Sand",
+   "call": "other",
+   "canopy_probability": 0.003333101747557521
+  },
+  {
+   "habitat": "Sand",
+   "call": "not decided",
+   "canopy_probability": 0.004789139609783888
+  },
+  {
+   "habitat": "Sand",
+   "call": "other",
+   "canopy_probability": 0.0001831650733947754
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.045594602823257446
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.024678576737642288
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.0006682611419819295
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.00612848624587059
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.0347532294690609
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.008785142563283443
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.04981400817632675
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.1117217019200325
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.1300065815448761
+  },
+  {
+   "habitat": "Sand",
+   "call": "other",
+   "canopy_probability": 0.01954689808189869
+  },
+  {
+   "habitat": "Sand",
+   "call": "not decided",
+   "canopy_probability": 0.01995648443698883
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.001103056245483458
+  },
+  {
+   "habitat": "Rock",
+   "call": "canopy",
+   "canopy_probability": 0.4193306863307953
+  },
+  {
+   "habitat": "Rock",
+   "call": "other",
+   "canopy_probability": 0.19067370891571045
+  }
+ ],
+ "areas": {
+  "canopy_ha": 6.896556250000001,
+  "sand_ha": 5.0153187500000005,
+  "rock_ha": 1.7339625,
+  "hidden_ha": 12.60628125,
+  "thin_ha": 0.2869875,
+  "canopy_lower_ha": 6.896556250000001,
+  "canopy_upper_ha": 19.789825,
+  "canopy_share_of_visible": 0.4949862106213205,
+  "visible_share": 0.524992246112282
+ }
+}

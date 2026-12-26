@@ -1,0 +1,18 @@
+{
+ "net_weight": 0.75,
+ "temperature": 1.07,
+ "centre": true,
+ "trained_on": [
+  "west1",
+  "west2",
+  "west3",
+  "east1",
+  "east2",
+  "east3"
+ ],
+ "discs": 1227,
+ "sha256": {
+  "trees.txt": "d4ac14e3a7083d677f794fbd6113da51a2c32b553fd60bfc5422252a663df945",
+  "net.pt": "8ca3bf24e0e06b84737281ecb14077d4bd81b2e0beb306423e48e371b80a248e"
+ }
+}

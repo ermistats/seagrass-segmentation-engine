@@ -1,0 +1,35 @@
+{
+ "written": "26 December 2026, after the model was frozen and before any prediction outside Samos",
+ "rule": "present = Posidonia oceanica recorded, alone or mixed; absent = another bottom recorded; every other value is excluded",
+ "xiromero": {
+  "field": "Habitat",
+  "present": ["Posidonia oceanica", "Posidonia/Matte morte", "Rock/Sand/Posidonia", "Posidonia/Rock"],
+  "absent": ["Rock", "Sand", "Mud", "Matte morte", "Matte Morte", "Sand/Rock", "Cymodocea nodosa", "Rock/Sponges",
+             "Sand/Matte morte", "Cymodocea/Matte morte", "Rock/Sand/Matte morte"],
+  "exclude_if": {"Comment": ["Deep Limit"]}
+ },
+ "kythros": {
+  "field": "Habitat",
+  "present": ["Posidonia", "Posidonia/Rock", "Sand/Posidonia"],
+  "absent": ["Rock", "Sand", "Sand/Rock"],
+  "exclude_values": {"Posidonia-DL": "deep limit", "mix": "no usable bottom", "Cliff": "no usable bottom"},
+  "exclude_if": {"Comment": ["DL"]}
+ },
+ "argolic": {
+  "field": "Habitat_ty",
+  "present": ["Posidonia", "Mix- Posidonia, Dead mate"],
+  "absent": ["Rock", "Cymodocea", "Sand", "Mix- Sand, Pebbles", "Mix- Sand, Mud", "Mix- Sand, Macroalgae, Pebbles",
+             "Pebbles", "Mud", "Mix- Sand, Rock", "Mix- Sand, Cymodocea", "Mix- Sand, Macroalgae",
+             "Mix- Sand, Mud, Pebbles", "Mix- Rock, Macroalgae", "Mix- Sand, Mud, Cymodocea", "Mix- Sand, Rock, Mud",
+             "Mix- Pebble, Mud"],
+  "exclude_values": {"": "no usable bottom"},
+  "exclude_if": {"Deep_limit": ["Yes"]}
+ },
+ "bottom_types": {
+  "Posidonia oceanica": ["Posidonia"],
+  "Cymodocea nodosa": ["Cymodocea"],
+  "dead matte": ["Matte morte", "Matte Morte", "Dead mate"],
+  "rock": ["Rock"],
+  "sand, mud or pebbles": ["Sand", "Mud", "Pebble"]
+ }
+}
