@@ -1,0 +1,932 @@
+{
+ "blend": {
+  "East 1": {
+   "photographs": 66,
+   "size": [
+    8324,
+    9432
+   ],
+   "same_grid": true,
+   "seconds": 12.1,
+   "lossless": {
+    "mean": 1.449,
+    "median": 1,
+    "p99": 9,
+    "above_10_percent": 0.495,
+    "megapixels": 34.2
+   },
+   "after_the_same_jpeg": {
+    "mean": 0.187,
+    "median": 0,
+    "p99": 3,
+    "above_10_percent": 0.062,
+    "megapixels": 34.2
+   },
+   "own_colour_offsets": {
+    "largest_difference": 0.00449,
+    "samples": 55153,
+    "mismatch_before": 0.1603,
+    "mismatch_after": 0.0558
+   }
+  },
+  "East 2": {
+   "photographs": 71,
+   "size": [
+    7320,
+    10665
+   ],
+   "same_grid": true,
+   "seconds": 12.8,
+   "lossless": {
+    "mean": 1.299,
+    "median": 1,
+    "p99": 9,
+    "above_10_percent": 0.547,
+    "megapixels": 34.5
+   },
+   "after_the_same_jpeg": {
+    "mean": 0.181,
+    "median": 0,
+    "p99": 3,
+    "above_10_percent": 0.09,
+    "megapixels": 34.6
+   },
+   "own_colour_offsets": {
+    "largest_difference": 0.00314,
+    "samples": 95306,
+    "mismatch_before": 0.1283,
+    "mismatch_after": 0.0358
+   }
+  }
+ },
+ "chain": {
+  "given": {
+   "seconds": 135,
+   "report": {
+    "water": {
+     "1": {
+      "altitude_m": -36.0,
+      "source": "given"
+     },
+     "2": {
+      "altitude_m": -62.0,
+      "source": "given"
+     }
+    },
+    "network": {
+     "pairs": 2526,
+     "pairs_by_points": 215,
+     "pairs_by_points_kept": 215,
+     "flights": [
+      {
+       "flight": 1,
+       "source": "yaw",
+       "correction_deg": 90.69228822396553,
+       "spread_deg": 0.3157255739027107,
+       "photographs": 36,
+       "first_estimate_deg": 88.7824229530741
+      },
+      {
+       "flight": 2,
+       "source": "yaw",
+       "correction_deg": 138.28064886760313,
+       "spread_deg": 1.4794370683412694,
+       "photographs": 33,
+       "first_estimate_deg": 139.00949532609076
+      }
+     ],
+     "pairs_by_seabed": 622,
+     "pieces_of_seabed": 10611,
+     "pairs_by_seabed_dropped": 29,
+     "photographs_kept_off_seabed": 4,
+     "error_points_m": {
+      "median": 0.18482463041460034,
+      "p90": 0.9373231732092001
+     },
+     "error_seabed_m": {
+      "median": 0.2976927632769105,
+      "p90": 0.7035128426462529
+     },
+     "placed_by": {
+      "points": 156,
+      "seabed": 48,
+      "position": 40
+     },
+     "moved_m_median": 2.0285420228268256
+    }
+   },
+   "all": {
+    "photographs": 244,
+    "middle_m": {
+     "median": 0.992,
+     "p90": 4.114
+    },
+    "corners_m": {
+     "median": 1.575,
+     "p90": 4.321
+    },
+    "turn_deg": {
+     "median": 0.674,
+     "p90": 1.078
+    },
+    "scale_percent": {
+     "median": 0.524,
+     "p90": 2.558
+    },
+    "common_shift_m": [
+     -0.0,
+     0.0
+    ],
+    "middle_m_by_published_kind": {
+     "points": {
+      "photographs": 155,
+      "median": 1.058,
+      "p90": 4.148
+     },
+     "seabed": {
+      "photographs": 49,
+      "median": 1.329,
+      "p90": 4.411
+     },
+     "position": {
+      "photographs": 40,
+      "median": 0.002,
+      "p90": 0.287
+     }
+    }
+   },
+   "areas": {
+    "East 1": {
+     "distance": {
+      "photographs": 126,
+      "middle_m": {
+       "median": 0.801,
+       "p90": 2.093
+      },
+      "corners_m": {
+       "median": 1.089,
+       "p90": 2.168
+      },
+      "turn_deg": {
+       "median": 0.629,
+       "p90": 0.885
+      },
+      "scale_percent": {
+       "median": 0.334,
+       "p90": 0.531
+      },
+      "common_shift_m": [
+       -0.0,
+       -0.0
+      ],
+      "middle_m_by_published_kind": {
+       "points": {
+        "photographs": 89,
+        "median": 0.874,
+        "p90": 2.089
+       },
+       "seabed": {
+        "photographs": 19,
+        "median": 0.799,
+        "p90": 1.803
+       },
+       "position": {
+        "photographs": 18,
+        "median": 0.002,
+        "p90": 0.694
+       }
+      }
+     },
+     "to_solid": {
+      "photographs": 126,
+      "median": 1.34,
+      "p90": 2.68
+     },
+     "own_choice": {
+      "photographs": 74,
+      "in_the_published_mosaic": 54,
+      "difference": {
+       "mean": 9.387,
+       "median": 3,
+       "p99": 88,
+       "above_10_percent": 22.436,
+       "megapixels": 33.9
+      },
+      "colour": {
+       "samples": 67613,
+       "mismatch_before": 0.1441575437784195,
+       "mismatch_after": 0.055384679960583494
+      },
+      "cover": {
+       "area_ha": 21.997,
+       "seen_by": {
+        "one": 0.19907405279191467,
+        "two": 0.3145036976615101,
+        "more": 0.48642224954657526
+       },
+       "area_placed_by": {
+        "points": 0.7038227566421367,
+        "seabed": 0.15444995179316115,
+        "position": 0.14172729156470223
+       }
+      }
+     },
+     "published_choice": {
+      "photographs": 66,
+      "in_the_published_mosaic": 66,
+      "difference": {
+       "mean": 8.915,
+       "median": 2,
+       "p99": 88,
+       "above_10_percent": 21.605,
+       "megapixels": 33.9
+      },
+      "colour": {
+       "samples": 54697,
+       "mismatch_before": 0.15942096710205078,
+       "mismatch_after": 0.0560993368205149
+      },
+      "cover": {
+       "area_ha": 21.776,
+       "seen_by": {
+        "one": 0.26680117777749957,
+        "two": 0.31558058819632673,
+        "more": 0.4176182340261737
+       },
+       "area_placed_by": {
+        "points": 0.7096791571436456,
+        "seabed": 0.15754026060851758,
+        "position": 0.1327805822478368
+       }
+      }
+     }
+    },
+    "East 2": {
+     "distance": {
+      "photographs": 118,
+      "middle_m": {
+       "median": 1.391,
+       "p90": 4.351
+      },
+      "corners_m": {
+       "median": 2.235,
+       "p90": 4.743
+      },
+      "turn_deg": {
+       "median": 0.696,
+       "p90": 1.249
+      },
+      "scale_percent": {
+       "median": 2.158,
+       "p90": 2.801
+      },
+      "common_shift_m": [
+       -0.03,
+       0.02
+      ],
+      "middle_m_by_published_kind": {
+       "points": {
+        "photographs": 66,
+        "median": 2.22,
+        "p90": 4.353
+       },
+       "seabed": {
+        "photographs": 30,
+        "median": 1.41,
+        "p90": 4.92
+       },
+       "position": {
+        "photographs": 22,
+        "median": 0.002,
+        "p90": 0.128
+       }
+      }
+     },
+     "to_solid": {
+      "photographs": 118,
+      "median": 2.41,
+      "p90": 5.04
+     },
+     "own_choice": {
+      "photographs": 72,
+      "in_the_published_mosaic": 55,
+      "difference": {
+       "mean": 9.261,
+       "median": 2,
+       "p99": 100,
+       "above_10_percent": 19.863,
+       "megapixels": 34.1
+      },
+      "colour": {
+       "samples": 86031,
+       "mismatch_before": 0.12834905087947845,
+       "mismatch_after": 0.038110912430066556
+      },
+      "cover": {
+       "area_ha": 21.903,
+       "seen_by": {
+        "one": 0.21113726905142227,
+        "two": 0.2910662276854682,
+        "more": 0.49779650326310954
+       },
+       "area_placed_by": {
+        "points": 0.5797013331257529,
+        "seabed": 0.22911357718073858,
+        "position": 0.19118508969350853
+       }
+      }
+     },
+     "published_choice": {
+      "photographs": 71,
+      "in_the_published_mosaic": 71,
+      "difference": {
+       "mean": 9.123,
+       "median": 2,
+       "p99": 100,
+       "above_10_percent": 19.667,
+       "megapixels": 34.0
+      },
+      "colour": {
+       "samples": 87154,
+       "mismatch_before": 0.12881185114383698,
+       "mismatch_after": 0.03665695509445501
+      },
+      "cover": {
+       "area_ha": 21.851,
+       "seen_by": {
+        "one": 0.23508027362820444,
+        "two": 0.28593848031134655,
+        "more": 0.478981246060449
+       },
+       "area_placed_by": {
+        "points": 0.5735361228178355,
+        "seabed": 0.23440817938141847,
+        "position": 0.19205569780074608
+       }
+      }
+     }
+    }
+   },
+   "to_solid": {
+    "photographs": 244,
+    "median": 1.88,
+    "p90": 3.67
+   }
+  },
+  "automatic": {
+   "seconds": 135,
+   "report": {
+    "water": {
+     "1": {
+      "altitude_m": -39.022962933113035,
+      "source": "photographs, 64 pairs"
+     },
+     "2": {
+      "altitude_m": -58.31902097799257,
+      "source": "photographs, 67 pairs"
+     }
+    },
+    "network": {
+     "pairs": 2628,
+     "pairs_by_points": 215,
+     "pairs_by_points_kept": 215,
+     "flights": [
+      {
+       "flight": 1,
+       "source": "yaw",
+       "correction_deg": 89.8954843820311,
+       "spread_deg": 0.3157255732077999,
+       "photographs": 36,
+       "first_estimate_deg": 88.7824229643877
+      },
+      {
+       "flight": 2,
+       "source": "yaw",
+       "correction_deg": 138.16444946442869,
+       "spread_deg": 1.479437063753835,
+       "photographs": 33,
+       "first_estimate_deg": 139.009495316399
+      }
+     ],
+     "pairs_by_seabed": 643,
+     "pieces_of_seabed": 11160,
+     "pairs_by_seabed_dropped": 29,
+     "photographs_kept_off_seabed": 1,
+     "error_points_m": {
+      "median": 0.1735269035874604,
+      "p90": 0.9491642138560389
+     },
+     "error_seabed_m": {
+      "median": 0.2957432598893195,
+      "p90": 0.6972193133565417
+     },
+     "placed_by": {
+      "points": 156,
+      "seabed": 46,
+      "position": 42
+     },
+     "moved_m_median": 2.3311391633255676
+    }
+   },
+   "all": {
+    "photographs": 244,
+    "middle_m": {
+     "median": 1.19,
+     "p90": 2.846
+    },
+    "corners_m": {
+     "median": 1.678,
+     "p90": 3.311
+    },
+    "turn_deg": {
+     "median": 0.645,
+     "p90": 1.305
+    },
+    "scale_percent": {
+     "median": 1.221,
+     "p90": 2.523
+    },
+    "common_shift_m": [
+     0.0,
+     -0.0
+    ],
+    "middle_m_by_published_kind": {
+     "points": {
+      "photographs": 155,
+      "median": 1.376,
+      "p90": 2.721
+     },
+     "seabed": {
+      "photographs": 49,
+      "median": 1.284,
+      "p90": 3.733
+     },
+     "position": {
+      "photographs": 40,
+      "median": 0.002,
+      "p90": 1.582
+     }
+    }
+   },
+   "areas": {
+    "East 1": {
+     "distance": {
+      "photographs": 126,
+      "middle_m": {
+       "median": 1.256,
+       "p90": 2.91
+      },
+      "corners_m": {
+       "median": 1.971,
+       "p90": 3.294
+      },
+      "turn_deg": {
+       "median": 0.797,
+       "p90": 1.414
+      },
+      "scale_percent": {
+       "median": 1.569,
+       "p90": 2.534
+      },
+      "common_shift_m": [
+       0.02,
+       -0.02
+      ],
+      "middle_m_by_published_kind": {
+       "points": {
+        "photographs": 89,
+        "median": 1.448,
+        "p90": 2.976
+       },
+       "seabed": {
+        "photographs": 19,
+        "median": 0.789,
+        "p90": 3.336
+       },
+       "position": {
+        "photographs": 18,
+        "median": 0.002,
+        "p90": 0.004
+       }
+      }
+     },
+     "to_solid": {
+      "photographs": 126,
+      "median": 1.71,
+      "p90": 3.1
+     },
+     "own_choice": {
+      "photographs": 74,
+      "in_the_published_mosaic": 54,
+      "difference": {
+       "mean": 10.241,
+       "median": 3,
+       "p99": 99,
+       "above_10_percent": 23.422,
+       "megapixels": 33.6
+      },
+      "colour": {
+       "samples": 64455,
+       "mismatch_before": 0.14399270713329315,
+       "mismatch_after": 0.05548724727274851
+      },
+      "cover": {
+       "area_ha": 21.701,
+       "seen_by": {
+        "one": 0.20553685871535562,
+        "two": 0.3173116624319582,
+        "more": 0.47715147885268616
+       },
+       "area_placed_by": {
+        "points": 0.7039959718166369,
+        "seabed": 0.1283436068957365,
+        "position": 0.16766042128762665
+       }
+      }
+     },
+     "published_choice": {
+      "photographs": 66,
+      "in_the_published_mosaic": 66,
+      "difference": {
+       "mean": 9.927,
+       "median": 2,
+       "p99": 99,
+       "above_10_percent": 22.621,
+       "megapixels": 33.5
+      },
+      "colour": {
+       "samples": 52174,
+       "mismatch_before": 0.15929768979549408,
+       "mismatch_after": 0.05614002415811883
+      },
+      "cover": {
+       "area_ha": 21.493,
+       "seen_by": {
+        "one": 0.27663710809312003,
+        "two": 0.3167263031165792,
+        "more": 0.40663658879030073
+       },
+       "area_placed_by": {
+        "points": 0.7099109240826921,
+        "seabed": 0.13475842652198605,
+        "position": 0.1553306493953219
+       }
+      }
+     }
+    },
+    "East 2": {
+     "distance": {
+      "photographs": 118,
+      "middle_m": {
+       "median": 1.179,
+       "p90": 2.721
+      },
+      "corners_m": {
+       "median": 1.495,
+       "p90": 3.225
+      },
+      "turn_deg": {
+       "median": 0.266,
+       "p90": 1.243
+      },
+      "scale_percent": {
+       "median": 0.658,
+       "p90": 2.493
+      },
+      "common_shift_m": [
+       0.0,
+       -0.0
+      ],
+      "middle_m_by_published_kind": {
+       "points": {
+        "photographs": 66,
+        "median": 1.256,
+        "p90": 2.312
+       },
+       "seabed": {
+        "photographs": 30,
+        "median": 1.346,
+        "p90": 3.831
+       },
+       "position": {
+        "photographs": 22,
+        "median": 0.002,
+        "p90": 1.583
+       }
+      }
+     },
+     "to_solid": {
+      "photographs": 118,
+      "median": 2.29,
+      "p90": 3.47
+     },
+     "own_choice": {
+      "photographs": 72,
+      "in_the_published_mosaic": 55,
+      "difference": {
+       "mean": 9.14,
+       "median": 2,
+       "p99": 99,
+       "above_10_percent": 19.803,
+       "megapixels": 34.5
+      },
+      "colour": {
+       "samples": 96224,
+       "mismatch_before": 0.12656889855861664,
+       "mismatch_after": 0.03697684307903522
+      },
+      "cover": {
+       "area_ha": 22.419,
+       "seen_by": {
+        "one": 0.20026684104750342,
+        "two": 0.28696737236304487,
+        "more": 0.5127657865894517
+       },
+       "area_placed_by": {
+        "points": 0.5859859263428614,
+        "seabed": 0.2150911438569679,
+        "position": 0.19892292980017068
+       }
+      }
+     },
+     "published_choice": {
+      "photographs": 71,
+      "in_the_published_mosaic": 71,
+      "difference": {
+       "mean": 9.004,
+       "median": 2,
+       "p99": 99,
+       "above_10_percent": 19.677,
+       "megapixels": 34.5
+      },
+      "colour": {
+       "samples": 97427,
+       "mismatch_before": 0.12775883078575134,
+       "mismatch_after": 0.03571408156600538
+      },
+      "cover": {
+       "area_ha": 22.394,
+       "seen_by": {
+        "one": 0.22192294386485004,
+        "two": 0.28638942066074285,
+        "more": 0.4916876354744071
+       },
+       "area_placed_by": {
+        "points": 0.5812658962948907,
+        "seabed": 0.22119923241946055,
+        "position": 0.1975348712856488
+       }
+      }
+     }
+    }
+   },
+   "to_solid": {
+    "photographs": 244,
+    "median": 1.97,
+    "p90": 3.33
+   }
+  }
+ },
+ "repeat": {
+  "all": {
+   "photographs": 244,
+   "middle_m": {
+    "median": 0.903,
+    "p90": 2.08
+   },
+   "corners_m": {
+    "median": 1.209,
+    "p90": 2.382
+   },
+   "turn_deg": {
+    "median": 0.352,
+    "p90": 0.909
+   },
+   "scale_percent": {
+    "median": 0.662,
+    "p90": 1.417
+   },
+   "common_shift_m": [
+    0.01,
+    0.0
+   ],
+   "middle_m_by_published_kind": {
+    "points": {
+     "photographs": 155,
+     "median": 1.035,
+     "p90": 2.077
+    },
+    "seabed": {
+     "photographs": 49,
+     "median": 0.854,
+     "p90": 2.576
+    },
+    "position": {
+     "photographs": 40,
+     "median": 0.003,
+     "p90": 0.237
+    }
+   }
+  },
+  "published_to_solid": {
+   "photographs": 244,
+   "median": 1.47,
+   "p90": 2.86
+  },
+  "repeat_to_solid": {
+   "photographs": 244,
+   "median": 1.93,
+   "p90": 3.16
+  },
+  "areas": {
+   "East 1": {
+    "distance": {
+     "photographs": 126,
+     "middle_m": {
+      "median": 0.674,
+      "p90": 1.987
+     },
+     "corners_m": {
+      "median": 1.014,
+      "p90": 2.258
+     },
+     "turn_deg": {
+      "median": 0.297,
+      "p90": 0.788
+     },
+     "scale_percent": {
+      "median": 0.748,
+      "p90": 1.503
+     },
+     "common_shift_m": [
+      0.11,
+      0.0
+     ],
+     "middle_m_by_published_kind": {
+      "points": {
+       "photographs": 89,
+       "median": 0.898,
+       "p90": 2.03
+      },
+      "seabed": {
+       "photographs": 19,
+       "median": 0.422,
+       "p90": 1.569
+      },
+      "position": {
+       "photographs": 18,
+       "median": 0.003,
+       "p90": 0.006
+      }
+     }
+    },
+    "published_to_solid": {
+     "photographs": 126,
+     "median": 0.99,
+     "p90": 1.87
+    },
+    "repeat_to_solid": {
+     "photographs": 126,
+     "median": 1.35,
+     "p90": 3.1
+    },
+    "published_choice": {
+     "difference": {
+      "mean": 8.719,
+      "median": 2,
+      "p99": 88,
+      "above_10_percent": 21.059,
+      "megapixels": 33.9
+     }
+    }
+   },
+   "East 2": {
+    "distance": {
+     "photographs": 118,
+     "middle_m": {
+      "median": 1.156,
+      "p90": 2.275
+     },
+     "corners_m": {
+      "median": 1.515,
+      "p90": 2.694
+     },
+     "turn_deg": {
+      "median": 0.42,
+      "p90": 1.39
+     },
+     "scale_percent": {
+      "median": 0.645,
+      "p90": 1.241
+     },
+     "common_shift_m": [
+      0.0,
+      -0.0
+     ],
+     "middle_m_by_published_kind": {
+      "points": {
+       "photographs": 66,
+       "median": 1.48,
+       "p90": 2.076
+      },
+      "seabed": {
+       "photographs": 30,
+       "median": 1.529,
+       "p90": 2.633
+      },
+      "position": {
+       "photographs": 22,
+       "median": 0.003,
+       "p90": 1.862
+      }
+     }
+    },
+    "published_to_solid": {
+     "photographs": 118,
+     "median": 2.05,
+     "p90": 3.25
+    },
+    "repeat_to_solid": {
+     "photographs": 118,
+     "median": 2.31,
+     "p90": 3.32
+    },
+    "published_choice": {
+     "difference": {
+      "mean": 8.315,
+      "median": 2,
+      "p99": 93,
+      "above_10_percent": 18.675,
+      "megapixels": 34.4
+     }
+    }
+   }
+  }
+ },
+ "engine": {
+  "East 1": {
+   "stored": {
+    "water_ha": 18.55,
+    "same_class_percent": 99.07,
+    "canopy_iou": 0.978,
+    "canopy_ha": [
+     3.68,
+     3.684
+    ],
+    "water_in_one_only_percent": 0.08
+   },
+   "given_own_choice": {
+    "water_ha": 18.4,
+    "same_class_percent": 94.28,
+    "canopy_iou": 0.835,
+    "canopy_ha": [
+     3.64,
+     3.683
+    ],
+    "water_in_one_only_percent": 2.44
+   },
+   "automatic_own_choice": {
+    "water_ha": 18.24,
+    "same_class_percent": 93.39,
+    "canopy_iou": 0.811,
+    "canopy_ha": [
+     3.593,
+     3.681
+    ],
+    "water_in_one_only_percent": 2.9
+   }
+  },
+  "East 2": {
+   "stored": {
+    "water_ha": 19.33,
+    "same_class_percent": 99.01,
+    "canopy_iou": 0.971,
+    "canopy_ha": [
+     3.856,
+     3.831
+    ],
+    "water_in_one_only_percent": 0.04
+   },
+   "given_own_choice": {
+    "water_ha": 19.09,
+    "same_class_percent": 93.56,
+    "canopy_iou": 0.793,
+    "canopy_ha": [
+     3.78,
+     3.821
+    ],
+    "water_in_one_only_percent": 1.63
+   },
+   "automatic_own_choice": {
+    "water_ha": 19.29,
+    "same_class_percent": 94.02,
+    "canopy_iou": 0.808,
+    "canopy_ha": [
+     3.872,
+     3.831
+    ],
+    "water_in_one_only_percent": 1.61
+   }
+  }
+ }
+}

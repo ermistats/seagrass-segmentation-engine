@@ -1,0 +1,6 @@
+{
+ "what": "East 2 made by `posimap mosaic` from its 118 photographs (1,536 pixels wide), read by the engine that was trained on the western site; agreement with the labels after the best common shift of up to 2 m",
+ "published mosaic": {"agreement_with_labels": 0.919, "canopy_share_of_visible": 0.536},
+ "rebuilt": {"agreement_with_labels": 0.886, "canopy_share_of_visible": 0.534},
+ "rebuilt with --clear-glare": {"agreement_with_labels": 0.884, "canopy_share_of_visible": 0.531}
+}

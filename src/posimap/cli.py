@@ -1,4 +1,4 @@
-"""Command line: ``posimap map | app | engine | train | satellite``."""
+"""Command line: ``posimap mosaic | map | app | engine | train | satellite``."""
 
 from __future__ import annotations
 
@@ -117,6 +117,10 @@ def parser() -> argparse.ArgumentParser:
     q.add_argument("--crs")
     q.add_argument("-o", "--out", default="trees.txt")
     q.set_defaults(run=_train)
+
+    from .photos.mosaic import register as register_mosaic
+
+    register_mosaic(sub)
 
     try:
         from .satellite import register

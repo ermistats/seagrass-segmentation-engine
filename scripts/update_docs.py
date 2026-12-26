@@ -166,6 +166,68 @@ def satellite():
     return t + "Details in [docs/satellite.md](docs/satellite.md)."
 
 
+def glare():
+    r = json.loads((B / "photos/glare.json").read_text())
+    a, b = r["surface_pattern_left"], r["seabed_detail_left"]
+    t = f"| {r['places']} places, 0.03 to 1 m | Left after cleaning, median (range) |\n|---|---:|\n"
+    t += f"| Surface pattern | {pct(a['median'], 0)} % ({pct(a['lowest'], 0)} to {pct(a['highest'], 0)}) |\n"
+    t += f"| Seabed detail | {pct(b['median'], 0)} % ({pct(b['lowest'], 0)} to {pct(b['highest'], 0)}) |\n\n"
+    s = [q["like_left_out_shot"] for q in r["rows"] if "like_left_out_shot" in q]
+    t += f"{r['places_without_visible_seabed']} more places show open water only and cannot be aligned. "
+    t += f"At the {len(s)} places with three or more aligned photographs, a stack resembles a photograph that was left "
+    return (
+        t
+        + "out more than a single photograph does (correlation "
+        + ", ".join(f"{y:.2f} against {x:.2f}" for x, y in s)
+        + ")."
+    )
+
+
+def rebuild():
+    r = json.loads((B / "photos/rebuild.json").read_text())
+    t = "| Cameras from | Median error (px) | 90 % below (px) | Within 2 px (%) |\n|---|---:|---:|---:|\n"
+    names = {"tags": "GPS and gimbal tags", "tags, heading corrected": "tags, compass corrected",
+             "original solution": "original solution, adjusted to its own matches", "new solver": "**this package**"}  # fmt: skip
+    for k, n in names.items():
+        q = r["hidden_tie_points_px"][k]
+        t += f"| {n} | {q['median']:.2f} | {q['p90']:.1f} | {pct(q['within_2_px'], 0)} |\n"
+    s, e = r["solver"], r["engine"]
+    a, b, c = e["published mosaic"], e["rebuilt"], e["rebuilt, glare cleaned"]
+    t += f"\n{r['photographs']} photographs, {r['observations']:,} observations of {r['tie_points']:,} points, solved in "
+    t += f"{s['seconds']:.0f} seconds. The compass error of the flight, {r['common_heading_error']:.0f} degrees, was found "
+    t += "without help.\n\nThe engine then read the published and the rebuilt mosaic:\n\n"
+    t += (
+        "| Mosaic | Agreement with the labels (%) | Same class as from the published mosaic (%) | Canopy, share of the "
+    )
+    t += "visible seabed (%) |\n|---|---:|---:|---:|\n"
+    for n, q in (("Published", a), ("Rebuilt", b), ("Rebuilt, glare cleaned", c)):
+        same = pct(q["same_class_after_shift"], 0) if "same_class" in q else "–"
+        t += f"| {n} | {pct(q['agreement_with_labels'])} | {same} | {pct(q['canopy_share_of_visible'], 0)} |\n"
+    t += (
+        f"\nThe two mosaics lie {abs(b['shift_m'][0]):.0f} m apart to the east and {abs(b['shift_m'][1]):.0f} m to the "
+    )
+    t += "north; the comparison allows for it. Cleaning makes the seabed easier to see for a person. It does not help the "
+    return t + "engine, which was trained on photographs as they are, so it is an option and not the default."
+
+
+def photos_short():
+    g = json.loads((B / "photos/glare.json").read_text())
+    r = json.loads((B / "photos/rebuild.json").read_text())
+    e, h = r["engine"], r["hidden_tie_points_px"]
+    a, b = e["published mosaic"]["agreement_with_labels"], e["rebuilt"]["agreement_with_labels"]
+    t = f"**Tested on real photographs.** Cleaning leaves {pct(g['surface_pattern_left']['median'], 0)} % of the surface "
+    t += f"pattern and {pct(g['seabed_detail_left']['median'], 0)} % of the seabed detail (medians of {g['places']} places). "
+    t += f"West 3 was rebuilt from its {r['photographs']} photographs: at tie points hidden from the solver the median error "
+    t += f"is {h['new solver']['median']:.2f} pixels, against {h['tags']['median']:.0f} with the drone's own tags. The engine "
+    t += (
+        f"reads the rebuilt mosaic as well as the published one ({pct(b)} % and {pct(a)} % agreement with the labels). "
+    )
+    m = json.loads((B / "photos/mosaic.json").read_text())["engine"]
+    same = [q["automatic_own_choice"]["same_class_percent"] for q in m.values()]
+    t += "East 1 and East 2, joined on a plane from their photographs alone, give the same class as the published mosaics "
+    return t + f"on {min(same):.0f} and {max(same):.0f} % of the water."
+
+
 BLOCKS = dict(
     drone=drone,
     parts=parts,
@@ -176,6 +238,9 @@ BLOCKS = dict(
     external=external,
     **{"external-short": external_short},
     satellite=satellite,
+    glare=glare,
+    rebuild=rebuild,
+    **{"photos-short": photos_short},
 )
 
 

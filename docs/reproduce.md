@@ -45,4 +45,14 @@ python scripts/update_docs.py                                       # tables of 
 python scripts/open_samos.py --unseen                               # all six areas in the web page
 ```
 
+## The photograph modules
+
+They need original photographs, which are not public.
+
+```bash
+python benchmarks/photos/glare.py FOLDER_OF_PLACES                  # repeated shots -> glare.json
+python benchmarks/photos/rebuild.py PHOTOS TAGS PLAN MOSAIC WORK    # West 3 in 3-D -> rebuild.json
+python benchmarks/photos/mosaic.py --help                           # East 1 and East 2 -> mosaic.json
+```
+
 One training run takes about six minutes on an Apple M4 Pro. Results on another device differ in the last digits, because GPU arithmetic is not bitwise reproducible.

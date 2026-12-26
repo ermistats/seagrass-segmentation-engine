@@ -1,0 +1,101 @@
+{
+ "photographs": 77,
+ "pairs": 186,
+ "tie_points": 6904,
+ "observations": 17068,
+ "matching_seconds": 23.8,
+ "common_heading_error": 13.0,
+ "hidden_tie_points_px": {
+  "tags": {
+   "median": 19.851030920477783,
+   "p90": 98.78288256761347,
+   "within_2_px": 0.1995540691192865,
+   "n": 3588
+  },
+  "tags, heading corrected": {
+   "median": 3.4528180288448227,
+   "p90": 14.419203588665809,
+   "within_2_px": 0.3743032329988852,
+   "n": 3588
+  },
+  "original solution": {
+   "median": 0.28806612896039463,
+   "p90": 1.3083838298803736,
+   "within_2_px": 0.9484392419175028,
+   "n": 3588
+  },
+  "new solver": {
+   "median": 0.19808001432153238,
+   "p90": 1.2161907092967241,
+   "within_2_px": 0.9534559643255296,
+   "n": 3588
+  }
+ },
+ "solver": {
+  "seconds": 2.8,
+  "median_residual_px": 0.1546745512659652,
+  "kept": 0.8692289664869932,
+  "focal_px": 1269.4539316854743,
+  "original_focal_px": 1276.2225207052577
+ },
+ "engine": {
+  "published mosaic": {
+   "agreement_with_labels": 0.7312218545517877,
+   "canopy_ha": 4.7413125,
+   "sand_ha": 4.9432687500000005,
+   "rock_ha": 0.5826250000000001,
+   "hidden_ha": 2.078325,
+   "thin_ha": 0.07641875000000001,
+   "canopy_lower_ha": 4.7413125,
+   "canopy_upper_ha": 6.896056250000001,
+   "canopy_share_of_visible": 0.45838016169379686,
+   "visible_share": 0.832689312064531
+  },
+  "rebuilt": {
+   "same_class": 0.8687667112126479,
+   "same_class_after_shift": 0.8891033670014493,
+   "shift_m": [
+    1.0,
+    1.0
+   ],
+   "drawing_seconds": 44,
+   "agreement_with_labels": 0.7292004426259039,
+   "width": 4477,
+   "height": 4314,
+   "photographs": 68,
+   "filled_ha": 16.208571875,
+   "canopy_ha": 4.6885125,
+   "sand_ha": 4.90968125,
+   "rock_ha": 0.5868187500000001,
+   "hidden_ha": 1.8679000000000001,
+   "thin_ha": 0.11846875000000001,
+   "canopy_lower_ha": 4.6885125,
+   "canopy_upper_ha": 6.67488125,
+   "canopy_share_of_visible": 0.4550415909186033,
+   "visible_share": 0.8465334408943931
+  },
+  "rebuilt, glare cleaned": {
+   "same_class": 0.8518076417783125,
+   "same_class_after_shift": 0.8717675321104196,
+   "shift_m": [
+    1.0,
+    1.0
+   ],
+   "drawing_seconds": 154,
+   "agreement_with_labels": 0.7000437479091073,
+   "width": 4477,
+   "height": 4314,
+   "photographs": 75,
+   "filled_ha": 16.208571875,
+   "canopy_ha": 4.783025,
+   "sand_ha": 4.89426875,
+   "rock_ha": 0.68330625,
+   "hidden_ha": 1.70526875,
+   "thin_ha": 0.11078125000000001,
+   "canopy_lower_ha": 4.783025,
+   "canopy_upper_ha": 6.599075,
+   "canopy_share_of_visible": 0.4567711637851024,
+   "visible_share": 0.8599558376072236
+  }
+ }
+}

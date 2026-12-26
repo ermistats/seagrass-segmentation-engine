@@ -14,8 +14,12 @@ In the picture above, the trees take the shadow of a sandbank for canopy. The ne
 
 ## The engine
 
+It is a chain of modules. Each can be used alone.
+
+
 | Stage | What it does | In numbers |
 |---|---|---|
+| **0. Photographs** | sun glare and ripples cleared, camera angle, lens and refraction corrected, all photographs joined | [`posimap.photos`](docs/photos.md) |
 | **1. Grid** | any mosaic, any projection, averaged to one metric grid | 0.25 m |
 | **2. Expert 1: trees** | measures each pixel: logarithmic colour, contrast with the surroundings, texture | 35 predictors, 1,100 trees |
 | **3. Expert 2: network** | reads shape and setting, and finds the shoreline | ResNet-18 U-Net, 13.1 M parameters |
@@ -29,6 +33,24 @@ What makes it work on a coast it has never seen:
 - **Water that changes in training.** Each training window gets a new exposure, colour cast, haze and blur. The trees get the same in the space of their predictors, where a change of light is a shift and a change of clarity a factor.
 - **Points that become shapes.** Only 1.6 % of the water is labelled, as small discs. The trees of each flight turn its discs into a dense map, and the network learns shapes from that. No scene lends anything to another.
 - **Knowing what it cannot see.** Hidden water is a class of its own, so deep water is never counted as bare or as canopy.
+
+### Before the engine: from photographs to a mosaic
+
+![Sun and ripples cleared, camera angle corrected, photographs joined](docs/img/photos.png)
+
+Ordinary mapping software fails over water: the surface moves and shines, light bends on its way to the seabed, and open water has nothing to match. `posimap.photos` handles this:
+
+- **Sun.** Where the glitter must fall follows from the time, the place and the camera. Sparkles are filled, and ripples are subtracted with the red band, which sees the surface but not the deep seabed.
+- **Camera angle and lens.** Every pixel is followed through the lens, the tilt and the refraction at the surface, down to the seabed and back.
+- **Repeated shots.** Several photographs of one place, taken at any heading, become one.
+- **Matching and placing.** Points and patches of seabed tie the photographs together, on a plane or in full 3-D with a bundle adjustment under water. It finds a wrong compass by itself.
+- **Joining.** One exposure for all, the best view for every place, seams that do not show.
+
+<!-- photos-short:begin -->
+**Tested on real photographs.** Cleaning leaves 72 % of the surface pattern and 95 % of the seabed detail (medians of 6 places). West 3 was rebuilt from its 77 photographs: at tie points hidden from the solver the median error is 0.20 pixels, against 20 with the drone's own tags. The engine reads the rebuilt mosaic as well as the published one (72.9 % and 73.1 % agreement with the labels). East 1 and East 2, joined on a plane from their photographs alone, give the same class as the published mosaics on 93 and 94 % of the water.
+<!-- photos-short:end -->
+
+Equations and tests: [docs/photos.md](docs/photos.md).
 
 ### What each part adds
 
@@ -120,6 +142,7 @@ cd seagrass-segmentation-engine
 pip install -e ".[net]"      # both experts
 pip install -e .             # trees only, without PyTorch; needs a land polygon
 
+posimap mosaic photographs/ -o a.tif      # drone photographs to a mosaic
 posimap map a.tif b.tif c.tif -o out     # classes, probabilities, canopy outlines, report
 posimap app a.tif b.tif c.tif            # the same in the browser, with corrections
 posimap map a.tif --labels a_labels.csv  # apply saved corrections
@@ -167,6 +190,7 @@ Whether the seabed can be seen at all is recognised well, also at a new site (92
 
 | | |
 |---|---|
+| [Photographs](docs/photos.md) | sun glare, camera angle, refraction, matching, bundle adjustment, joining |
 | [The engine](docs/engine.md) | physics, predictors, network, loss, calibration, correction |
 | [Model card](docs/model_card.md) | intended use, scores by area, choices, known failures |
 | [Satellite](docs/satellite.md) | Sentinel-2 composites, canopy share of a 10 m cell |
@@ -176,6 +200,7 @@ Whether the seabed can be seen at all is recognised well, also at a new site (92
 ```
 src/posimap/engine.py    the engine: runs the stages, holds the experts, corrects, writes
 src/posimap/             raster, features, gbt, net, train_net, adapt, post, shore, metrics, cli
+src/posimap/photos/      sun, glare, camera, rectify, shots, match, adjust, bundle, colour, blend, render, mosaic
 src/posimap/app/         local web page (standard library server, plain JavaScript)
 src/posimap/satellite/   STAC search, composite, features, model, mapping
 scripts/                 preparation, training, benchmarks, figures
